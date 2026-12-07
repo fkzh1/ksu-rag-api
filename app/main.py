@@ -63,4 +63,4 @@ from fastapi.responses import FileResponse
 
 @app.get("/")
 def home():
-    return FileResponse("../chat.html")
+    return {"status": "ok", "service": "ksu-rag-api"}
