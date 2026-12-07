@@ -15,7 +15,7 @@ def _client_and_model(provider: str):
         return OpenAI(api_key=config.OPENAI_API_KEY), config.OPENAI_MODEL
     if provider == "llama":
         # Ollama لا يحتاج مفتاحاً حقيقياً، لكن المكتبة تتطلب قيمة
-        return OpenAI(base_url=config.LLAMA_BASE_URL, api_key="ollama"), config.LLAMA_MODEL
+        return OpenAI(base_url=config.LLAMA_BASE_URL, api_key=config.OPENAI_API_KEY or "ollama"), config.LLAMA_MODEL
     raise ValueError(f"مزوّد غير معروف: {provider} (استخدم openai أو llama)")
 
 
