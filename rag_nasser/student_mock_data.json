@@ -1,0 +1,34 @@
+{
+  "student_id": "441000000",
+  "name": "طالب تجريبي",
+  "major": "علوم حاسب",
+  "level": 6,
+  "total_required_hours": 132,
+  "completed_hours": 96,
+  "remaining_hours": 36,
+  "gpa": 3.8,
+  "expected_graduation": "مايو 2027",
+  "schedule": [
+    {
+      "course_name": "هياكل البيانات",
+      "course_code": "CSC 220",
+      "day": "الأحد",
+      "time": "9:00 ص - 10:30 ص",
+      "classroom": "مبنى 12 - قاعة 305"
+    },
+    {
+      "course_name": "قواعد البيانات",
+      "course_code": "CSC 340",
+      "day": "الإثنين",
+      "time": "11:00 ص - 12:30 م",
+      "classroom": "مبنى 9 - قاعة 110"
+    },
+    {
+      "course_name": "أمن المعلومات",
+      "course_code": "CSC 415",
+      "day": "الثلاثاء",
+      "time": "1:00 م - 2:30 م",
+      "classroom": "مبنى 12 - قاعة 201"
+    }
+  ]
+}
